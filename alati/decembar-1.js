@@ -68,7 +68,7 @@ B.push(page(T.G, 1, N2, `
 <div class="body" style="top:320px"><div class="ttl" style="font-size:128px">Kada se ne<br>venčava <span class="it">u 2027?</span></div>
 <div class="rule"></div><div class="sub" style="font-size:40px">Posti i dani kada crkva ne venčava.<br>Sačuvajte pre nego što zakažete datum.</div></div>`));
 const rows = [
-  ['Svake nedelje', 'Srede i petci', 'Posni dani tokom cele godine: crkva ne venčava ni sredom ni petkom.'],
+  ['Cele godine', 'Sredom i petkom', 'To su posni dani: crkva ne venčava ni sredom ni petkom.'],
   ['Proleće', '15. mart – 1. maj', 'Veliki (Vaskršnji) post. Vaskrs je 2. maja 2027, a ni Svetla nedelja posle njega nije za venčanja.'],
   ['Leto i jesen', 'Tri kraća posta', 'Petrovski post: 28. jun – 11. jul.<br>Gospojinski post: 14. – 27. avgust.<br>Strogi post su i 11. i 27. septembar.'],
   ['Zima', '28. novembar – 6. januar', 'Božićni post. Ne venčava se ni od Božića do Bogojavljenja (7. – 19. januar).'],
